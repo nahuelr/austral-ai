@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WIP - Agente Inteligente</title>
+    <style>
+        /* reset / box model */
+        *, *::before, *::after { box-sizing: border-box; }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* seguridad extra */
+            font-family: system-ui, sans-serif;
+            background: linear-gradient(135deg, #2c3e50, #4ca1af);
+            color: white;
+        }
+
+        /* centrado en pantalla */
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 100vh;
+        }
+
+        /* contenedor con padding (incluido en el ancho por box-sizing) */
+        .wrap {
+            width: 100%;
+            max-width: 900px;
+            padding: 1rem; /* ahora forma parte del ancho por box-sizing */
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            margin: 0 0 0.25rem 0;
+        }
+        h2 {
+            font-size: 1.05rem;
+            margin: 0 0 1rem 0;
+            font-weight: 400;
+            opacity: 0.95;
+        }
+
+        /* la imagen nunca excede el ancho visible, y se renderiza como bloque */
+        img {
+            display: block;
+            margin: 1.25rem auto;
+            max-width: 100%;
+            width: min(360px, 80%);
+            height: auto;
+            filter: drop-shadow(0 0 10px rgba(0,0,0,0.35));
+        }
+
+        .info {
+            max-width: 100%;
+            background: rgba(255,255,255,0.08);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+        .info p { margin: 0.25rem 0; font-size: .95rem; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <h1>🚧 WIP 🚧</h1>
+        <h2>Agente Inteligente para Perfilado de Inversores y Sugerencia de Carteras</h2>
+
+        <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/work-in-progress-design-template-6cc0b86afbb81d0528f26113e3ec02cf_screen.jpg?ts=1698307882" alt="Obreros trabajando">
+
+        <div class="info">
+            <p><strong>Trabajo Final - Diplomatura en Inteligencia Artificial</strong></p>
+            <p>Comisión C</p>
+            <p>Autores: Nahuel Rossi, Alejandro Chapero, Daniela Settembrino, Marcos Scoccimarro</p>
+            <p>Fecha: Septiembre 2025</p>
+            <p>Institución: Universidad Austral</p>
+        </div>
+    </div>
+</body>
+</html>
